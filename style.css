@@ -19,3 +19,16 @@ a{color:inherit;text-decoration:none}
 footer{background:#111;color:#ccc;margin-top:5rem}
 .view{animation:in .35s}@keyframes in{from{opacity:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.bar{background:#000;color:#fff;text-align:center;padding:6px;font-size:.8rem}
+.logo{font-stretch:125%;font-size:1.3rem}.search{flex:0 1 360px}
+.menu{display:flex;flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;gap:1.6rem!important;padding-block:.6rem;font-weight:650}
+.menu a:hover{box-shadow:0 2px #000}
+.hero{min-height:520px;padding:7vw;align-items:center}.hero h1{font-size:clamp(2.4rem,6vw,5rem)}
+.h1{background-color:#345047}.h2{background-color:#6d5531}
+.brands{display:flex;overflow-x:auto;justify-content:safe center;gap:3rem;padding:1.6rem;border-bottom:1px solid #ddd;font-weight:800;font-stretch:120%;white-space:nowrap;align-items:center}
+.brands img{height:40px;filter:grayscale(1)}.brands img:hover{filter:none}
+.tile a{display:flex;align-items:flex-end;height:160px;padding:1rem;background:#ececec;font-size:1.4rem;font-weight:750;transition:.2s}
+.tile a:hover{background:#111;color:#fff}
+.promo{background:#111;color:#fff;padding:3rem}footer a{display:block;padding:2px 0}
+@media(max-width:600px){.search{order:9;flex-basis:100%}.hero{min-height:420px}}
